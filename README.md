@@ -17,7 +17,6 @@ A buck converter is a DC-DC power electronic converter that steps down the input
 ## Software and Tools
 
 - OrCAD PSpice
-- MATLAB
 - Simulink
 
 ## Project Work
